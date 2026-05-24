@@ -1,4 +1,4 @@
-# GCPL AI Hackathon - Option A Multi-Agent Research Assistant
+# Multi-Agent Research Assistant
 
 This project implements a multi-agent system to research and produce a structured report for:
 
